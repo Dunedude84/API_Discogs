@@ -30,10 +30,6 @@ Application Android native qui interroge l'[API Discogs](https://www.discogs.com
 - `GET /users/{username}/collection/folders/0/releases` — récupération de la collection
 - `GET /releases/{release_id}` — détails d'un album
 
-## Captures d'écran
-
-<!-- Ajoutez ici une capture de l'application (ex. `screenshots/main_screen.png`) -->
-
 ## Configuration minimale
 
 - **Min SDK** : 24 (Android 7.0)
